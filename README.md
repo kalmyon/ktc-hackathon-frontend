@@ -1,0 +1,2 @@
+# ktc-hackathon-frontend
+KTCのハッカソンのフロントエンドです。
